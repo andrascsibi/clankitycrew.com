@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Clankity Crew</title>
+<meta name="description" content="Three dumb robots. One chaotic co-op puzzle-platformer. Coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clankity Crew">
+<meta property="og:description" content="Three dumb robots. One chaotic co-op puzzle-platformer. Coming soon.">
+<meta property="og:url" content="https://clankitycrew.com/">
+<meta property="og:image" content="https://clankitycrew.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://clankitycrew.com/">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:Rubik;font-weight:900;src:url(Rubik-Black.ttf);font-display:swap}
+@font-face{font-family:Rubik;font-weight:500;src:url(Rubik-Medium.ttf);font-display:swap}
+:root{--sun:#ffc629;--ink:#23160f;--floor:#e2542b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--sun);color:var(--ink);font:500 clamp(18px,2.2vmin + 8px,26px)/1.4 Rubik,system-ui,sans-serif;text-align:center;overflow-x:hidden}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:5vh 16px 3vh}
+h1{margin:0;font-size:min(17vw,25vh);font-weight:900;line-height:.86;letter-spacing:-.03em}
+h1 span{display:block}
+h1 i{display:inline-block;font-style:normal;transform:rotate(var(--r)) translateY(var(--y))}
+p{margin:0}
+.nb{white-space:nowrap}
+main p{margin-top:1.4em;max-width:26em;text-wrap:balance}
+.robots{display:flex;justify-content:center;align-items:flex-end;gap:5vw}
+.robots img{display:block;height:min(28vw,30vh);width:auto;image-rendering:pixelated;transform-origin:50% 100%;animation:hop 1.791s infinite}
+.robots img:nth-child(2){animation-delay:.448s}
+.robots img:nth-child(3){animation-delay:.896s}
+/* one hop every 4 beats at 134 BPM, the tempo of the song */
+@keyframes hop{0%,28%,100%{transform:none}4%{transform:scale(1.12,.84)}13%{transform:translateY(-22%) scale(.95,1.06)}22%{transform:scale(1.12,.86)}}
+footer{background:var(--floor);border-top:8px solid var(--ink);padding:24px 16px 28px;font-size:17px}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.robots img{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1 aria-label="Clankity Crew"><span aria-hidden="true"><i style="--r:-5deg;--y:.02em">C</i><i style="--r:3deg;--y:-.03em">l</i><i style="--r:-3deg;--y:.03em">a</i><i style="--r:5deg;--y:-.02em">n</i><i style="--r:-4deg;--y:.02em">k</i><i style="--r:6deg;--y:-.04em">i</i><i style="--r:-3deg;--y:.02em">t</i><i style="--r:5deg;--y:0em">y</i></span><span aria-hidden="true"><i style="--r:4deg;--y:0em">C</i><i style="--r:-4deg;--y:.03em">r</i><i style="--r:3deg;--y:-.02em">e</i><i style="--r:-5deg;--y:.02em">w</i></span></h1>
+  <p>Three dumb robots. One chaotic <span class="nb">co-op</span> puzzle-platformer. Coming&nbsp;soon.</p>
+</main>
+<div class="robots"><img src="opi.png" alt="Opi, a boxy robot on tracks"><img src="curi.png" alt="Curi, a round robot with one orange eye"><img src="spiri.png" alt="Spiri, a pink robot on spidery legs"></div>
+<footer>Can't wait? Meet them in <a href="https://store.steampowered.com/app/1029220/Terraforming_Earth/">Terraforming Earth</a> on Steam.</footer>
+</body>
+</html>
